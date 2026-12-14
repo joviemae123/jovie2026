@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html >
+        <head>
+            <title>Exercise 6 - My Web Development Portfolio</title>
+            <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+
+            <aside class="sidebar">
+                <div class="sidebar-profile">
+                    <h1>My Web Portfolio</h1>
+                    <p>Jovie Mae M. Cagomoc<br>BSOA-2 | NwSSU</p>
+                </div>
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="exercise1.html">Exercise 1</a>
+                    <a href="exercise2.html">Exercise 2</a>
+                    <a href="exercise3.html">Exercise 3</a>
+                    <a href="exercise4.html">Exercise 4</a>
+                    <a href="exercise5.html">Exercise 5</a>
+                    <a href="exercise6.html" class="active">Exercise 6</a>
+                    <a href="exercise7.html">Exercise 7</a>
+                    <a href="exercise8.html">Exercise 8</a>
+                </nav>
+            </aside>
+
+            <div class="content-wrapper">
+                <main>
+                    <div class="exercise-box">
+                        <div class="exercise-header">
+                            <h2>Exercise 6: Membership Registration Form (MRF)</h2>
+                            <a href="index.html" class="btn">Back to Homepage</a>
+                        </div>
+
+                        <div class="exercise-output">
+                            <h2>MEMBERSHIP REGISTRATION FORM (MRF)</h2>
+                            <p><strong>FPF095</strong></p>
+                            <p><strong>INSTRUCTIONS:</strong></p>
+                            <ol>
+                                <li>Type or print all entries in BLOCK or CAPITAL LETTERS.</li>
+                                <li>Submit this form and present at least one (1) valid ID.</li>
+                                <li>To complete the membership registration process, you are required to accomplish the Member's Data Form (MDF) via on-line Membership Registration System or by submitting the duly accomplished MDF.</li>
+                            </ol>
+                            <br>
+
+                            <form>
+                                <fieldset style="padding:1rem; margin-bottom:1rem;">
+                                    <legend><strong>MEMBERSHIP CATEGORY</strong></legend>
+                                    <label><input type="checkbox" name="category" value="OFW"> OVERSEAS FILIPINO WORKER (OFW)</label><br>
+                                    <label><input type="checkbox" name="category" value="Self-Employed"> SELF-EMPLOYED</label>
+                                </fieldset>
+
+                                <fieldset style="padding:1rem; margin-bottom:1rem;">
+                                    <legend><strong>REGISTRANT</strong></legend>
+                                    <p><strong>NAME:</strong></p>
+                                    <label>LAST NAME: <input type="text" name="lastname"></label><br><br>
+                                    <label>FIRST NAME: <input type="text" name="firstname"></label><br><br>
+                                    <label>NAME EXTENSION (e.g. Jr., III): <input type="text" name="ext"></label><br><br>
+                                    <label>MIDDLE NAME: <input type="text" name="middlename"></label>
+                                    <label><input type="checkbox" name="nomiddle"> NO MIDDLE NAME</label><br><br>
+
+                                    <p><strong>MOTHER'S MAIDEN NAME:</strong></p>
+                                    <label>LAST NAME: <input type="text" name="m_lastname"></label><br><br>
+                                    <label>FIRST NAME: <input type="text" name="m_firstname"></label><br><br>
+                                    <label>MIDDLE NAME: <input type="text" name="m_middlename"></label>
+                                    <label><input type="checkbox" name="m_nomiddle"> NO MIDDLE NAME</label><br><br>
+
+                                    <label>FOR HDMF USE ONLY — REGISTRATION TRACKING No.: <input type="text" name="tracking"></label><br><br>
+
+                                    <label>DATE OF BIRTH (mm / dd / yyyy): <input type="date" name="dob"></label><br><br>
+
+                                    <p><strong>GENDER:</strong></p>
+                                    <label><input type="radio" name="gender" value="Male"> Male</label>
+                                    <label><input type="radio" name="gender" value="Female"> Female</label><br><br>
+
+                                    <p><strong>CIVIL STATUS:</strong></p>
+                                    <label><input type="radio" name="civil" value="Single"> Single</label>
+                                    <label><input type="radio" name="civil" value="Widow/er"> Widow/er</label>
+                                    <label><input type="radio" name="civil" value="Married"> Married</label>
+                                    <label><input type="radio" name="civil" value="Legally separated"> Legally separated</label>
+                                    <label><input type="radio" name="civil" value="Annulled"> Annulled</label><br><br>
+
+                                    <label>TAXPAYERS IDENTIFICATION No. (TIN): <input type="text" name="tin"></label><br><br>
+                                    <label>SSS/GSIS No.: <input type="text" name="sss"></label><br><br>
+                                    <label>PASSPORT No.: <input type="text" name="passport"></label>
+                                </fieldset>
+
+                                <fieldset style="padding:1rem; margin-bottom:1rem;">
+                                    <legend><strong>ADDRESS &amp; CONTACT DETAILS</strong></legend>
+                                    <p><strong>PRESENT HOME ADDRESS:</strong></p>
+                                    <label>Unit/Room No., Floor, Building Name or Lot/Block/Phase/House No. and Street Name:<br>
+                                    <input type="text" name="pres_street" size="55"></label><br><br>
+                                    <label>Subdivision, Barangay, Municipality/City, Province and State/Country / ZIP Code:<br>
+                                    <input type="text" name="pres_city" size="55"></label><br><br>
+
+                                    <p><strong>PERMANENT HOME ADDRESS:</strong></p>
+                                    <label>Unit/Room No., Floor, Building Name or Lot/Block/Phase/House No. and Street Name:<br>
+                                    <input type="text" name="perm_street" size="55"></label><br><br>
+                                    <label>Subdivision, Barangay, Municipality/City, Province / ZIP Code:<br>
+                                    <input type="text" name="perm_city" size="55"></label><br><br>
+
+                                    <p><strong>CONTACT DETAILS (Indicate country code if abroad):</strong></p>
+                                    <label>Home: <input type="tel" name="home"></label>
+                                    <label>Cell Phone: <input type="tel" name="cellphone"></label>
+                                    <label>Email Address: <input type="email" name="email"></label><br><br>
+
+                                    <p><strong>PREFERRED MAILING ADDRESS:</strong></p>
+                                    <label><input type="radio" name="mailing" value="Present"> Present Home Address</label>
+                                    <label><input type="radio" name="mailing" value="Permanent"> Permanent Home Address</label>
+                                </fieldset>
+
+                                <p><em>I HEREBY CERTIFY THAT THE INFORMATION GIVEN AND ALL STATEMENTS MADE HEREIN ARE TRUE AND CORRECT.</em></p><br>
+                                <label>SIGNATURE OF REGISTRANT: <input type="text" name="signature"></label>
+                                <label>DATE: <input type="date" name="sign_date"></label><br><br>
+                                <p><small>THIS FORM MAY BE REPRODUCED. NOT FOR SALE.</small></p><br>
+                                <button type="submit" class="btn">Submit Form</button>
+                            </form>
+                        </div>
+
+                        <br>
+                        <a href="index.html" class="btn">Back to Homepage</a>
+                    </div>
+                </main>
+
+                <footer>
+                    <p>&copy; 2026 Jovie Mae M. Cagomoc | BSOA-2 Web Development Portfolio</p>
+                </footer>
+            </div>
+
+        </body>
+        </html>
